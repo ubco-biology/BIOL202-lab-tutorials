@@ -242,10 +242,10 @@ Then install the course package:
 
 ```{r}
 #| eval: false
-remotes::install_github("ubco-biology/biol202_ubco@v2026.1")
+remotes::install_github("ubco-biology/biol202_ubco@v2026.1.1")
 ```
 
-The `@v2026.1` at the end ensures that you are using the correct version of the package for the given
+The `@v2026.1.1` at the end ensures that you are using the correct version of the package for the given
 term. It will keep installing the same version even if the package is updated later for
 a future term. This makes sure everyone in BIOL 202 this term is running
 identical package versions.

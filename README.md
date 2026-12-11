@@ -9,7 +9,7 @@ Requires [Quarto](https://quarto.org) and the `biol202` package, pinned to the v
 tagged for the current term so the rendered output matches what students see:
 
 ```r
-remotes::install_github("ubco-biology/biol202_ubco@v2026.1")
+remotes::install_github("ubco-biology/biol202_ubco@v2026.1.1")
 ```
 
 Then:
